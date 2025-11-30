@@ -151,8 +151,16 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Disclaimer
 
+> [!NOTE]
+> This software was created with AI assistance. The code is provided as-is for educational and practical purposes.
+
 > [!WARNING]
-> This software is provided "AS IS" without warranty of any kind. The authors are not responsible for any data loss, file corruption, or other damages resulting from the use of this software.
+> **The author (noob) assumes NO responsibility or liability for:**
+> - Any data loss, file corruption, or damages resulting from the use of this software
+> - Any bugs, errors, or unexpected behavior
+> - Any consequences of using this software in production environments
+> 
+> **USE AT YOUR OWN RISK.**
 
 > [!CAUTION]
 > - **Quick Save will overwrite files** with the `_r` suffix. Always backup important images before processing.
@@ -163,6 +171,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Always keep backups of original images
 - Test the software with non-critical files first
 - Verify results before saving over important files
+
 
 ---
 
